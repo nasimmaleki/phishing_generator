@@ -82,7 +82,7 @@ return [
             'host'   => env('DB_HOST', 'localhost'),
             'port'   => env('DB_PORT', '4051'),
             'username' => env('DB_USERNAME', 'neo4j'),
-            'password' => env('DB_PASSWORD', 'cic')
+            'password' => env('DB_PASSWORD')
         ]
 
 
